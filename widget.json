@@ -1,0 +1,354 @@
+{
+  "alertsEnabled": {
+    "type": "dropdown",
+    "label": "Enable Alerts",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Alerts"
+  },
+  "alertDuration": {
+    "type": "number",
+    "label": "Alert Duration (seconds)",
+    "value": 5,
+    "min": 2,
+    "max": 30,
+    "step": 1,
+    "group": "Alerts"
+  },
+  "alertSound": {
+    "type": "sound-input",
+    "label": "Alert Sound",
+    "value": "",
+    "group": "Alerts"
+  },
+  "showAlerts": {
+    "type": "dropdown",
+    "label": "Show Alert Box",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Alerts"
+  },
+
+  "timerEnabled": {
+    "type": "dropdown",
+    "label": "Enable Timer",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Timer"
+  },
+  "timerMode": {
+    "type": "dropdown",
+    "label": "Timer Mode",
+    "value": "countup",
+    "options": {
+      "countup": "Count Up (Stream Timer)",
+      "countdown": "Countdown"
+    },
+    "group": "Timer"
+  },
+  "countdownMinutes": {
+    "type": "number",
+    "label": "Countdown Minutes",
+    "value": 60,
+    "min": 1,
+    "max": 1440,
+    "step": 1,
+    "group": "Timer"
+  },
+  "timerWarningSeconds": {
+    "type": "number",
+    "label": "Warning at (seconds remaining)",
+    "value": 60,
+    "min": 0,
+    "max": 600,
+    "step": 10,
+    "group": "Timer"
+  },
+  "showTimer": {
+    "type": "dropdown",
+    "label": "Show Timer Section",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Timer"
+  },
+
+  "eventQueueEnabled": {
+    "type": "dropdown",
+    "label": "Enable Event Queue",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Event Queue"
+  },
+  "maxQueueItems": {
+    "type": "number",
+    "label": "Max Events Shown",
+    "value": 8,
+    "min": 3,
+    "max": 20,
+    "step": 1,
+    "group": "Event Queue"
+  },
+  "showEventQueue": {
+    "type": "dropdown",
+    "label": "Show Event Queue",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Event Queue"
+  },
+
+  "goalEnabled": {
+    "type": "dropdown",
+    "label": "Enable Goal Bar",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Goal Bar"
+  },
+  "goalType": {
+    "type": "dropdown",
+    "label": "Goal Type",
+    "value": "subscriber",
+    "options": {
+      "subscriber": "Subscribers",
+      "follower": "Followers",
+      "tip": "Tips / Donations"
+    },
+    "group": "Goal Bar"
+  },
+  "goalTarget": {
+    "type": "number",
+    "label": "Goal Target",
+    "value": 100,
+    "min": 1,
+    "max": 100000,
+    "step": 1,
+    "group": "Goal Bar"
+  },
+  "goalLabel": {
+    "type": "text",
+    "label": "Goal Label",
+    "value": "Sub Goal",
+    "group": "Goal Bar"
+  },
+  "showGoal": {
+    "type": "dropdown",
+    "label": "Show Goal Bar",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Goal Bar"
+  },
+
+  "tickerEnabled": {
+    "type": "dropdown",
+    "label": "Enable Ticker",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Ticker"
+  },
+  "tickerText": {
+    "type": "text",
+    "label": "Ticker Text",
+    "value": "Welcome to the stream! 🐺 Enjoy your stay.",
+    "group": "Ticker"
+  },
+  "tickerScroll": {
+    "type": "dropdown",
+    "label": "Scroll Ticker",
+    "value": "yes",
+    "options": {
+      "yes": "Yes (Scrolling)",
+      "no": "No (Static)"
+    },
+    "group": "Ticker"
+  },
+  "showTicker": {
+    "type": "dropdown",
+    "label": "Show Ticker",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Ticker"
+  },
+
+  "statsEnabled": {
+    "type": "dropdown",
+    "label": "Enable Session Stats",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Session Stats"
+  },
+  "showStats": {
+    "type": "dropdown",
+    "label": "Show Stats Bar",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Session Stats"
+  },
+
+  "particlesEnabled": {
+    "type": "dropdown",
+    "label": "Enable Particles",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "Visual Effects"
+  },
+  "particleCount": {
+    "type": "number",
+    "label": "Particle Count",
+    "value": 15,
+    "min": 0,
+    "max": 50,
+    "step": 5,
+    "group": "Visual Effects"
+  },
+
+  "asmrEnabled": {
+    "type": "dropdown",
+    "label": "Enable ASMR System",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "ASMR Sound Queue"
+  },
+  "asmrTimerMinutes": {
+    "type": "number",
+    "label": "ASMR Timer Duration (minutes)",
+    "value": 5,
+    "min": 1,
+    "max": 60,
+    "step": 1,
+    "group": "ASMR Sound Queue"
+  },
+  "asmrMaxQueue": {
+    "type": "number",
+    "label": "Max Queue Size",
+    "value": 5,
+    "min": 1,
+    "max": 20,
+    "step": 1,
+    "group": "ASMR Sound Queue"
+  },
+  "asmrAllowAll": {
+    "type": "dropdown",
+    "label": "Who Can Use !queue",
+    "value": "yes",
+    "options": {
+      "yes": "Everyone",
+      "no": "Mods Only"
+    },
+    "group": "ASMR Sound Queue"
+  },
+  "showAsmrTimer": {
+    "type": "dropdown",
+    "label": "Show ASMR Timer",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "ASMR Sound Queue"
+  },
+  "showAsmrQueue": {
+    "type": "dropdown",
+    "label": "Show Sound Queue List",
+    "value": "yes",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "ASMR Sound Queue"
+  },
+
+  "primaryColor": {
+    "type": "colorpicker",
+    "label": "Primary Color (Crimson)",
+    "value": "#dc143c",
+    "group": "Theme"
+  },
+  "accentColor": {
+    "type": "colorpicker",
+    "label": "Accent Color (Gilded Gold)",
+    "value": "#c9a84c",
+    "group": "Theme"
+  },
+  "textColor": {
+    "type": "colorpicker",
+    "label": "Text Color",
+    "value": "#ede6d6",
+    "group": "Theme"
+  },
+  "bgOpacity": {
+    "type": "slider",
+    "label": "Background Opacity",
+    "value": 0.85,
+    "min": 0,
+    "max": 1,
+    "step": 0.05,
+    "group": "Theme"
+  },
+
+  "apiPollingEnabled": {
+    "type": "dropdown",
+    "label": "Enable API Polling",
+    "value": "no",
+    "options": {
+      "yes": "Yes",
+      "no": "No"
+    },
+    "group": "API Integration"
+  },
+  "apiPollingUrl": {
+    "type": "text",
+    "label": "API URL",
+    "value": "",
+    "group": "API Integration"
+  },
+  "apiPollingInterval": {
+    "type": "number",
+    "label": "Poll Interval (seconds)",
+    "value": 30,
+    "min": 5,
+    "max": 300,
+    "step": 5,
+    "group": "API Integration"
+  }
+}

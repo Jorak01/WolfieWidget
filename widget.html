@@ -1,0 +1,152 @@
+<!-- ═══════════════════════════════════════════════════════════════
+     WolfieWidget — StreamElements Custom Widget
+     HTML Structure: Alerts, Timers, Event Queue, Goals, Layouts
+     ═══════════════════════════════════════════════════════════════ -->
+
+<link href="https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cinzel:wght@400;700;900&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet">
+
+<div id="wolfie-widget" class="widget-container">
+
+  <!-- ── AMBIENT PARTICLES (background atmosphere) ── -->
+  <div id="particles" class="particles-layer"></div>
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 1: ALERT BOX
+       Displays follow, sub, donation, raid, gift, bits
+       ══════════════════════════════════════════════════ -->
+  <div id="alert-box" class="alert-box hidden">
+    <div class="alert-frame">
+      <div class="alert-frame-corner top-left"></div>
+      <div class="alert-frame-corner top-right"></div>
+      <div class="alert-frame-corner bottom-left"></div>
+      <div class="alert-frame-corner bottom-right"></div>
+
+      <div class="alert-content">
+        <div id="alert-icon" class="alert-icon">🐺</div>
+        <div id="alert-title" class="alert-title">New Follower!</div>
+        <div id="alert-name" class="alert-name">Username</div>
+        <div id="alert-message" class="alert-message"></div>
+        <div id="alert-amount" class="alert-amount"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 2: TIMER / COUNTDOWN
+       Configurable count-up or countdown timer
+       ══════════════════════════════════════════════════ -->
+  <div id="timer-section" class="timer-section">
+    <div class="timer-wrapper">
+      <div class="timer-label" id="timer-label">STREAM TIMER</div>
+      <div class="timer-display" id="timer-display">00:00:00</div>
+      <div class="timer-sub-label" id="timer-sub-label"></div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 3: EVENT QUEUE / RECENT EVENTS
+       Rolling list of recent stream events
+       ══════════════════════════════════════════════════ -->
+  <div id="event-queue" class="event-queue">
+    <div class="queue-header">
+      <span class="queue-title">Recent Events</span>
+      <span class="queue-divider">═══════════════</span>
+    </div>
+    <div id="event-list" class="event-list">
+      <!-- Events dynamically inserted here -->
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 4: GOAL BAR
+       Sub goal / donation goal progress tracker
+       ══════════════════════════════════════════════════ -->
+  <div id="goal-section" class="goal-section">
+    <div class="goal-wrapper">
+      <div class="goal-label" id="goal-label">Sub Goal</div>
+      <div class="goal-bar-track">
+        <div class="goal-bar-fill" id="goal-bar-fill" style="width: 0%"></div>
+        <div class="goal-bar-text" id="goal-bar-text">0 / 100</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 5A: ASMR TIMER
+       Dedicated countdown for current ASMR sound
+       ══════════════════════════════════════════════════ -->
+  <div id="asmr-timer-section" class="asmr-timer-section">
+    <div class="asmr-timer-wrapper">
+      <div class="asmr-timer-header">
+        <span class="asmr-timer-icon">🎧</span>
+        <span class="asmr-timer-label" id="asmr-timer-label">ASMR TIMER</span>
+      </div>
+      <div class="asmr-now-playing" id="asmr-now-playing">No sound active</div>
+      <div class="asmr-timer-display" id="asmr-timer-display">05:00</div>
+      <div class="asmr-timer-bar-track">
+        <div class="asmr-timer-bar-fill" id="asmr-timer-bar-fill" style="width: 100%"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 5B: ASMR SOUND QUEUE
+       Next 5 queued ASMR sounds (text only, no audio)
+       ══════════════════════════════════════════════════ -->
+  <div id="asmr-queue-section" class="asmr-queue-section">
+    <div class="asmr-queue-wrapper">
+      <div class="asmr-queue-header">
+        <span class="asmr-queue-icon">📋</span>
+        <span class="asmr-queue-title">Sound Queue</span>
+      </div>
+      <div class="asmr-queue-divider"></div>
+      <div id="asmr-queue-list" class="asmr-queue-list">
+        <div class="asmr-queue-empty" id="asmr-queue-empty">Queue is empty — type !queue &lt;sound&gt;</div>
+        <!-- Queue items dynamically inserted here -->
+      </div>
+      <div class="asmr-queue-footer" id="asmr-queue-footer">
+        <span id="asmr-queue-count">0 / 5 in queue</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 5C: CUSTOM TEXT / INFO TICKER
+       Scrolling or static custom messages
+       ══════════════════════════════════════════════════ -->
+  <div id="ticker-section" class="ticker-section">
+    <div class="ticker-wrapper">
+      <div class="ticker-content" id="ticker-content">
+        <span class="ticker-text" id="ticker-text">Welcome to the stream! 🐺 Enjoy your stay.</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════
+       SECTION 6: SESSION STATS
+       Live session counters for followers, subs, etc.
+       ══════════════════════════════════════════════════ -->
+  <div id="session-stats" class="session-stats">
+    <div class="stat-item">
+      <span class="stat-icon">👤</span>
+      <span class="stat-value" id="stat-followers">0</span>
+      <span class="stat-label">Followers</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-icon">⭐</span>
+      <span class="stat-value" id="stat-subscribers">0</span>
+      <span class="stat-label">Subs</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-icon">💰</span>
+      <span class="stat-value" id="stat-tips">$0</span>
+      <span class="stat-label">Tips</span>
+    </div>
+    <div class="stat-item">
+      <span class="stat-icon">💎</span>
+      <span class="stat-value" id="stat-cheers">0</span>
+      <span class="stat-label">Cheers</span>
+    </div>
+  </div>
+
+</div>
